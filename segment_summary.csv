@@ -1,0 +1,7 @@
+segment,customers,revenue,avg_recency,avg_orders,pct_customers,pct_revenue
+Champions,63,551692,7.6,10.7,21.0,53.7
+Loyal,56,222215,20.9,5.9,18.7,21.6
+At Risk,61,141248,98.6,4.6,20.3,13.7
+Lost,59,52533,127.4,2.0,19.7,5.1
+New / Promising,37,40964,8.5,2.2,12.3,4.0
+Needs Attention,24,19313,28.3,1.6,8.0,1.9
